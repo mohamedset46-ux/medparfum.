@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>طلب المنتج - medparfum</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header>
+  <h1>medparfum</h1>
+  <nav>
+    <a href="index.html">الرئيسية</a>
+    <a href="products.html">منتجاتنا</a>
+  </nav>
+</header>
+
+<section class="order-form">
+  <h2>نموذج الطلب</h2>
+  <form action="thankyou.html" method="GET">
+    <label for="product">المنتج:</label>
+    <input type="text" id="product" name="product" readonly value="عطر فاخر وردي">
+
+    <label for="name">الاسم الكامل:</label>
+    <input type="text" id="name" name="name" placeholder="أدخل اسمك" required>
+
+    <label for="phone">رقم الهاتف:</label>
+    <input type="tel" id="phone" name="phone" placeholder="أدخل رقمك" required>
+
+    <label for="city">المدينة:</label>
+    <input type="text" id="city" name="city" placeholder="أدخل مدينتك" required>
+
+    <button type="submit">إرسال الطلب</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2025 medparfum</p>
+</footer>
+
+</body>
+</html>
